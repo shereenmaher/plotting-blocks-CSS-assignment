@@ -1,0 +1,42 @@
+.container{
+    background-color: silver;
+    width: 950px;
+    height: 550px;
+    margin: 0px auto;
+}
+.top-nav{
+    background-color: green;
+    height: 100px;
+    width: 910px;
+    margin: 20px;
+    
+}
+.side-nav{
+    background-color: blue;
+    height: 300px;
+    width: 200px;
+    margin: 20px;
+    display: inline-block;
+}
+.main{
+    background-color: red;
+    height: 400px;
+    width: 665px;
+    display: inline-block;
+    margin: 20px;
+    vertical-align: top;
+}
+.sub-content{
+    background-color: yellow;
+    width: 200px;
+    height: 210px;
+    display: inline-block;
+    margin: 5px;
+}
+#advertisment{
+    background-color: purple;
+    width: 630px;
+    height: 150px;
+    margin: 5px;
+    
+}
